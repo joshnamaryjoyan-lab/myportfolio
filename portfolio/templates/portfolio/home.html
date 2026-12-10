@@ -1,0 +1,480 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joshna Mary | Portfolio</title>
+    <meta name="description" content="Portfolio of a Computer Science Engineering student interested in software development and technology.">
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="#home" class="logo">JM<span>.</span></a>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">☼</button>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HOME -->
+        <section class="hero section" id="home">
+
+            <div class="hero-content reveal">
+                <p class="eyebrow">
+                    <span class="status-dot"></span>
+                    COMPUTER SCIENCE ENGINEERING STUDENT
+                </p>
+
+                <h1>Hi, I'm <span>Joshna Mary</span></h1>
+
+                <h2>Learning, building and exploring technology.</h2>
+
+                <p class="hero-description">
+                    I'm a Computer Science Engineering student interested in
+                    software development, problem-solving and learning how technology works.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        Explore my work <span>↗</span>
+                    </a>
+
+                    <a href="#contact" class="btn btn-outline">
+                        Get in touch
+                    </a>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                </div>
+            </div>
+
+            <div class="hero-image reveal">
+                <div class="image-glow"></div>
+
+                <div class="profile-card">
+                    <img src="{% static 'img/joshh.jpeg' %}" alt="Profile">
+
+                    <div class="image-caption">
+                        <span class="caption-dot"></span>
+                        <span>Trivandrum, Kerala</span>
+                    </div>
+                </div>
+
+                <div class="floating-tag tag-one">Python</div>
+                <div class="floating-tag tag-two">CSE Student</div>
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+        <section class="section about-section" id="about">
+
+            <div class="section-heading reveal">
+                <p class="eyebrow">A LITTLE ABOUT ME</p>
+                <h2>Getting to know <span>me</span></h2>
+            </div>
+
+            <div class="about-grid">
+
+                <div class="about-text reveal">
+                    <p>
+                        I'm a third-year B.Tech Computer Science and Engineering
+                        student at Vimal Jyothi Engineering College, Kannur.
+                    </p>
+
+                    <p>
+                        I enjoy learning programming concepts and applying them
+                        through academic projects. My experience includes working
+                        with Python, Django, Java, C and SQL.
+                    </p>
+
+                    <p>
+                        I'm always looking for opportunities to improve my
+                        technical skills, learn from others and gain practical experience.
+                    </p>
+                </div>
+
+                <div class="about-stats reveal">
+
+                    <div class="stat-card">
+                        <h3>9.21</h3>
+                        <p>CGPA</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <h3>3rd</h3>
+                        <p>Year Student</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <h3>CSE</h3>
+                        <p>Honours</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <h3>2028</h3>
+                        <p>Graduation</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- SKILLS -->
+        <section class="section" id="skills">
+
+            <div class="section-heading reveal">
+                <p class="eyebrow">WHAT I WORK WITH</p>
+                <h2>My <span>skills</span></h2>
+                <p class="section-subtitle">
+                    Technologies and concepts I've been learning through coursework and projects.
+                </p>
+            </div>
+
+            <div class="skills-grid">
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon">⌨</div>
+                    <h3>Programming</h3>
+
+                    <div class="skill-tags">
+                        <span>Python</span>
+                        <span>Java</span>
+                        <span>C</span>
+                        <span>SQL</span>
+                    </div>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon">⌘</div>
+                    <h3>Web Development</h3>
+
+                    <div class="skill-tags">
+                        <span>Django</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                    </div>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon">▤</div>
+                    <h3>Core Concepts</h3>
+
+                    <div class="skill-tags">
+                        <span>DSA</span>
+                        <span>DBMS</span>
+                        <span>OOP</span>
+                        <span>OS</span>
+                        <span>Computer Networks</span>
+                    </div>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon">▦</div>
+                    <h3>Database</h3>
+
+                    <div class="skill-tags">
+                        <span>MySQL</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- PROJECTS -->
+        <section class="section projects-section" id="projects">
+
+            <div class="section-heading reveal">
+                <p class="eyebrow">THINGS I'VE BUILT</p>
+                <h2>Academic <span>projects</span></h2>
+                <p class="section-subtitle">
+                    A selection of projects I've worked on as part of my coursework.
+                </p>
+            </div>
+
+            <div class="projects-grid">
+
+                <article class="project-card reveal">
+                    <div class="project-number">01 / NETWORKING</div>
+                    <h3>Real-Time Packet Analyzer</h3>
+                    <p>
+                        A Python-based tool that captures and analyses network
+                        packets, classifying TCP, UDP and ICMP traffic and
+                        displaying packet details.
+                    </p>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>Networking</span>
+                        <span>Raw Sockets</span>
+                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <div class="project-number">02 / CRYPTOGRAPHY</div>
+                    <h3>Digital Signature and Document Verification</h3>
+                    <p>
+                        An academic project focused on digitally signing
+                        documents and verifying their authenticity.
+                    </p>
+                    <div class="project-tags">
+                        <span>Cryptography</span>
+                        <span>Digital Signature</span>
+                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <div class="project-number">03 / CRYPTOGRAPHY</div>
+                    <h3>Secure Message System using CRT</h3>
+                    <p>
+                        A secure message encoding and decoding project based
+                        on modular arithmetic and the Chinese Remainder Theorem.
+                    </p>
+                    <div class="project-tags">
+                        <span>Number Theory</span>
+                        <span>Cryptography</span>
+                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <div class="project-number">04 / DATABASE</div>
+                    <h3>Smart Hostel Administration System</h3>
+                    <p>
+                        A database project designed to organise hostel operations
+                        such as admissions, room allocation, fees and complaints.
+                    </p>
+                    <div class="project-tags">
+                        <span>SQL</span>
+                        <span>DBMS</span>
+                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <div class="project-number">05 / JAVA</div>
+                    <h3>Restaurant Ordering System</h3>
+                    <p>
+                        A Java GUI application for managing customer orders,
+                        billing and order history.
+                    </p>
+                    <div class="project-tags">
+                        <span>Java</span>
+                        <span>OOP</span>
+                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <div class="project-number">06 / SYSTEMS</div>
+                    <h3>Deadlock Detection Simulation</h3>
+                    <p>
+                        A C-based simulation that uses a Wait-For Graph and
+                        depth-first search to detect circular waiting between processes.
+                    </p>
+                    <div class="project-tags">
+                        <span>C</span>
+                        <span>DSA</span>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- EDUCATION -->
+        <section class="section" id="education">
+
+            <div class="section-heading reveal">
+                <p class="eyebrow">MY ACADEMIC BACKGROUND</p>
+                <h2><span>Education</span></h2>
+            </div>
+
+            <div class="timeline">
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <p class="timeline-date">2025 – 2028</p>
+                    <h3>B.Tech Computer Science and Engineering (Honours)</h3>
+                    <p>Vimal Jyothi Engineering College, Kannur</p>
+                    <span class="timeline-result">CGPA: 9.21</span>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <p class="timeline-date">Higher Secondary</p>
+                    <h3>Class XII</h3>
+                    <p>Higher Secondary Education</p>
+                    <span class="timeline-result">95.6%</span>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+                    <p class="timeline-date">Secondary Education</p>
+                    <h3>Class X</h3>
+                    <p>Secondary School Education</p>
+                    <span class="timeline-result">89%</span>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- EXPERIENCE -->
+        <section class="section experience-section" id="experience">
+
+            <div class="section-heading reveal">
+                <p class="eyebrow">LEARNING OUTSIDE THE CLASSROOM</p>
+                <h2>Experience & <span>activities</span></h2>
+            </div>
+
+            <div class="experience-grid">
+
+                <div class="experience-card reveal">
+                    <p class="eyebrow">MAY 2026</p>
+                    <h3>Python Django Intern</h3>
+                    <h4>Scope India Pvt Ltd, Trivandrum</h4>
+                    <p>
+                        Completed internship training in Python and Django and
+                        developed a personal portfolio website using Django, HTML and CSS.
+                    </p>
+                </div>
+
+                <div class="experience-card reveal">
+                    <p class="eyebrow">2026</p>
+                    <h3>Webmaster – IEEE Women in Engineering</h3>
+                    <h4>Vimal Jyothi Engineering College</h4>
+                    <p>
+                        Contributed to student activities through social media
+                        content, poster and certificate design, video editing
+                        and event photography.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- CERTIFICATES -->
+        <section class="section" id="certificates">
+
+            <div class="section-heading reveal">
+                <p class="eyebrow">CONTINUOUS LEARNING</p>
+                <h2>Certificates & <span>workshops</span></h2>
+            </div>
+
+            <div class="certificate-list reveal">
+
+                <div class="certificate-item">
+                    <span class="certificate-mark">01</span>
+                    <div>
+                        <h3>Database Management Systems</h3>
+                        <p>NPTEL – Elite Certificate</p>
+                    </div>
+                </div>
+
+                <div class="certificate-item">
+                    <span class="certificate-mark">02</span>
+                    <div>
+                        <h3>Digital 101</h3>
+                        <p>NASSCOM – 30-hour programme</p>
+                    </div>
+                </div>
+
+                <div class="certificate-item">
+                    <span class="certificate-mark">03</span>
+                    <div>
+                        <h3>Data Structures and Algorithms</h3>
+                        <p>Infosys Springboard</p>
+                    </div>
+                </div>
+
+                <div class="certificate-item">
+                    <span class="certificate-mark">04</span>
+                    <div>
+                        <h3>C Programming</h3>
+                        <p>Infosys Springboard</p>
+                    </div>
+                </div>
+
+                <div class="certificate-item">
+                    <span class="certificate-mark">05</span>
+                    <div>
+                        <h3>32-bit CPU Building Workshop</h3>
+                        <p>NIT Techfest 2026</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- CONTACT -->
+        <section class="section contact-section" id="contact">
+
+            <div class="contact-content reveal">
+                <p class="eyebrow">LET'S CONNECT</p>
+
+                <h2>Have an opportunity or just want to say hello?</h2>
+
+                <p>
+                    I'm open to learning opportunities, internships and
+                    connecting with people in tech.
+                </p>
+
+                <a href="mailto:joshnamaryjoyan@gmail.com" class="btn btn-primary">
+                    Send me an email ↗
+                </a>
+
+                <div class="contact-details">
+                    <a href="mailto:joshnamaryjoyan@gmail.com">
+                        joshnamaryjoyan@gmail.com
+                    </a>
+                    <span>Trivandrum, Kerala, India</span>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <a href="#home" class="logo">JM<span>.</span></a>
+        <p>Designed and built by Joshna Mary</p>
+        <p class="footer-copy">© 2026 All rights reserved.</p>
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="{% static 'js/script.js' %}"></script>
+
+</body>
+</html>
